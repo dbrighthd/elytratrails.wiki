@@ -49,7 +49,7 @@ Turn this off to assume vanilla elytra
 ## Extended EMF Support
 Allows packs to define custom trail emitters in _any_ entity. This can be laggy, so I gave players the option to turn it off
 
-<img width="800" alt="Extended EMF Support" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/emfextendedsupport.png" />
+<img width="400" alt="Extended EMF Support" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/emfextendedsupport.png" />
 
 
 ## Try Resource Pack Trails with No EMF Models
@@ -64,7 +64,7 @@ This logs trail creation and deletion. For the most part keep this off (as it ca
 ## Shader Forces Glowing 
 A lot of shader packs don't like it when I try to render translucent trails, but are okay with them if they are glowing. this option exists if people want the non-glowing translucent trails anyway. (Non-translucent non-glowing trails still work) (Except maybe wireframe)
 
-<img width="400" alt="shade force glowing" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/shaderforceglowing.png" />
+<img width="800" alt="shade force glowing" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/shaderforceglowing.png" />
 
 ## Clear All Trails 
 if set to "CLEAR", will clear all trails. 

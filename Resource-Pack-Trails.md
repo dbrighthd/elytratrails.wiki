@@ -121,8 +121,7 @@ If you want to define custom ENTITY trails without EMF, this gets a bit more lim
 
 The trail will spawn at the "center" of the entity (what ever the game considers the center, depends on the entity but for most models it is the feet), but you can offset this by definined `xOffset`, `yOffset`, and `zOffset`. These are in model units, so the same that blockbench uses.
 
-Here is an example of how the built-in arrow resource pack defines it in arrow.json
-
+Here is an example of how the built-in arrow resource pack defines it in arrow.json, to make the trail come from the back of the arrow
 ```json
 {
   "defaults": {
@@ -136,7 +135,7 @@ Here is an example of how the built-in arrow resource pack defines it in arrow.j
 }
 ```
 
-and here is what the built in allay.json looks like:
+and here is what the built in allay.json looks like, to make the trail come from the center of the allay's body:
 ```json
 {
   "defaults": {

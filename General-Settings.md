@@ -26,7 +26,7 @@ this determines the max quality of the trail, and how often a new wingtip point 
 
 ## Delay First Person Trail
 this makes the first person trail delay a bit before showing up/fading in.
-The way the camera works in Minecraft is that your camera is actually where your feet are?? so because of this, at higher FOVs it was possible to see your own trail in front of you, which was very annoying. This option exists to mitigate that
+The way the camera works in Minecraft while elytra flying is that your camera is actually where your feet are?? so because of this, at higher FOVs it was possible to see your own trail in front of you, which was very annoying. This option exists to mitigate that
 
 <img width="800" alt="firstpersondelayexplanation" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/firstpersondelayexplanation.png" />
 

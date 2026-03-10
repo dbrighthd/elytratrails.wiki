@@ -1,3 +1,5 @@
+Here are some explanations on how to use this mod's resource pack support. If you have any questions, feel free to reach out to me (dbrighthd on every platform) and I will do my best to answer!
+
 # Custom textures
 
 Put textures into `assets/elytratrails/textures/trails` in your resource pack, then players can select it by typing in the name of the png into their "Pride/Trail Texture" settings.

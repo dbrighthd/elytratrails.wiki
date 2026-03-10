@@ -11,7 +11,7 @@ Below is how you define custom entity trails using EMF:
 
 ## Custom Wingtips
 
-To create custom trail spawning points / wingtips in an EMF model, create a bone that contains the word "wingtip" or "trailspawner" in its name.
+To create custom trail spawning points / wingtips in an EMF model, create a bone that contains the word "wingtip" or "trailspawner" in its name. You can't have two bones of the same name with blockbench/json in general, so that is why this leniency exists. (so you can name the bone "leftwingtip2" or something. Also its not case sensitive)
 
 Some player settings change things about trails depending on if they come from the left or right wing, so to preserver that behaviour it is recommended to also include the words "left" on left wingtips and "right" on right wingtips.
 
@@ -27,7 +27,7 @@ If your custom elytra model has any custom wingtips, it will use those instead o
 
 To have your new custom wingtips use their own trail settings, create a json in your resource pack's `assets\elytratrails\trail_configs` folder.
 
-Make sure to name this json the name of your JEM model, **INCLUDING THE NUMBER**
+Make sure to name this json the name of your JEM model, **INCLUDING THE NUMBER** (So if your model is `elytra2.jem`, make sure you are naming the json `elytra2.json`. if your model is `axolotl.jem`, make sure the json is `axolotl.json)
 
 These jsons follow this format:
 
@@ -59,7 +59,7 @@ Here is an example of a config json
     "maxWidth": 1.0
   },
   "bones": {
-    "leftwingtip": {
+    "LeftWingTip": {
       "prideTrail" : "rainbow",
       "enableRandomWidth": true
     }
@@ -83,7 +83,7 @@ If you want to re-use trails or certain settings within trails, you can define p
     "parentPreset" : "hide"
   },
   "bones": {
-    "leftwingtip": {
+    "leftWingTip": {
       "parentPreset" : "rainbow",
       "prideTrail" : "" //despite there being a prideTrail defined in the "rainbow" preset, this takes priority!
     }
@@ -102,3 +102,48 @@ If you want to create your own presets specifically for your pack creation, but 
 ```
 
 That way you can have a bunch of presets without clogging the preset menu if you aren't intending for users to use them.
+
+## Limitations
+There are certain limitations when it comes to what you can influence per-trail. Mainly, you can only define speedDependentTrail and trailMinSpeed ONCE PER ENTITY, and it will apply to *all* trails of that entity. This is because the mod FIRST checks if it should even try to sample a trail from the entity before it knows anything about the entity's model or bones. This is an unfortunate limitation and I hope to circumvent it in the future, but until then please make sure that either you only have speedDependentTrail defined in the main entity model, or just one. These need to be specified in the json, not in the parent preset!
+
+On a similar note, for any non-elytra entity that has custom trails, speedDependentTrail is assumed to be false unless specified.(originally it fell back to whatever was defined in "Other's Trails", but that didnt feel right for general entities. although everything else does fall back to "Other's Trails" if not specified)
+
+
+# Custom Elytra Trails without EMF
+
+If you want to define custom elytra trails without requiring an EMF model, my mod will "assume" that the vanilla elytra's bones are named "leftWingTip" and "rightWingTip", so you can still define it in elytra.json in your `assets\elytratrails\trail_configs` folder, and even without EMF or any elytra models, it will work.
+
+
+
+# Custom Entity Trails without EMF
+
+If you want to define custom ENTITY trails without EMF, this gets a bit more limited, you can define ONE trail per entity without EMF. The settings for this trail must be in the "defaults" section of the JSON.
+
+The trail will spawn at the "center" of the entity (what ever the game considers the center, depends on the entity but for most models it is the feet), but you can offset this by definined `xOffset`, `yOffset`, and `zOffset`. These are in model units, so the same that blockbench uses.
+
+Here is an example of how the built-in arrow resource pack defines it in arrow.json
+
+```json
+{
+  "defaults": {
+    "parentPreset": "internal:arrow",
+    "speedDependentTrail": true,
+    "trailMinSpeed" : 0.05,
+    "xOffset": 8.0,
+    "yOffset": 0.0,
+    "zOffset": 0.0
+  }
+}
+```
+
+and here is what the built in allay.json looks like:
+```json
+{
+  "defaults": {
+    "parentPreset": "internal:allay",
+    "xOffset": 0.0,
+    "yOffset": 4.0,
+    "zOffset": 0.0
+  }
+}
+```

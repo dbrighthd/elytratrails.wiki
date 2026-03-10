@@ -1,6 +1,6 @@
 ## Pages
 
-- [Home](Wiki-Homepage)
+- [Wiki Homepage](Home)
 - [General Settings](General-Settings)
 - [Twirling!](Twirling)
 - [Presets](Trail-Presets)

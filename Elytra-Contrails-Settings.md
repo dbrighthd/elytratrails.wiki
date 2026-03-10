@@ -1,0 +1,52 @@
+# General
+General settings are options that apply to everyone's trails on your screen (as well as some other mod-specific stuff) These settings will _not_ be communicated online.
+
+## Enable All Trails
+This option is self explanatory. If turned on, trails will render. If turned off, they won't. They still get sampled though, I might make a toggle for that in the future
+
+
+## Snap Trail to Wingtip
+This option stores which emitter the trail came from, and tries to snap the first point to the position of that emitter. What this means in practice is that if this option is off, the front of the trail will jitter in proportion to your sample rate. if this option is on, it will always snap to the emitter it came from. This can look strange in sample rates below 20 per second.
+
+## Check for FA+Player Wingtips
+If this option is turned on, it will look for the left/right wings of the Fresh Animations Player resource pack, and then move the trail spawners accordingly. This option will be removed if FreshLX adds support for this mod
+
+## Fade Trails Close to Camera
+This _tries_ to fade trails that are too close to the camera, but with low sample rates it can get flickery, so it is off by default.
+
+## Sample Rate
+this determines the max quality of the trail, and how often a new wingtip point is added to the trail point. This is in times per second (Hz???)
+
+## Delay First Person Trail
+this makes the first person trail delay a bit before showing up/fading in.
+The way the camera works in Minecraft is that your camera is actually where your feet are?? so because of this, at higher FOVs it was possible to see your own trail in front of you, which was very annoying. This option exists to mitigate that
+
+## First Person Trail Fade Time
+This changes the time it take for the trails to fade in when in first person
+defaults to 0.2 seconds
+
+## Resource Pack Overrides
+If this is on, resource packs can override the settings of your elytra's trails. If you want to ignore that and keep your own settings, turn this off.
+
+## EMF Model Support
+Looks for custom emitters in EMF models, and animates them properly (or animates the vanilla elytra if there are no emitters).
+Turn this off to assume vanilla elytra
+
+## Extended EMF Support
+Allows packs to define custom trail emitters in _any_ entity. This can be laggy, so I gave players the option to turn it off
+
+## Try Resource Pack Trails with No EMF Models
+If there is a JSON defined for an entity trail but there is no corresponding EMF model/spawner defined (or if EMF isn't installed to begin with), try to put a trail there anyway. 
+
+Packs can use this functionality to define one trail per entity without needing EMF, and they can specify an "offset" from the model's center to spawn the trail from (Used in the built in arrow and allay packs!)
+
+
+## Log Trails
+This logs trail creation and deletion. For the most part keep this off (as it causes logspam and potentially extra lag) unless I ask you to turn it on to debug something
+
+## Shader Forces Glowing 
+A lot of shader packs don't like it when I try to render translucent trails, but are okay with them if they are glowing. this option exists if people want the non-glowing translucent trails anyway. (Non-translucent non-glowing trails still work) (Except maybe wireframe)
+
+## Clear All Trails 
+if set to "CLEAR", will clear all trails. 
+You can also just do the `/elytratrails clear` client command

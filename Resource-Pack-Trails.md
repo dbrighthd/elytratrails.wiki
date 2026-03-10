@@ -57,7 +57,7 @@ the settings in "Defaults" will be what the trail emitters in your model will de
 
 Note that you are not required to put anything in the "defaults" section of the json, and if nothing is there then it will fallback to the player's settings (whether it be "Your Trails" for the client's player or "Other's Trails" if it is someone else or any other entity).
 
-These settings follow the exact format as the Trail Presets, where you are not required to list *every* possible option, just the ones you want to set.
+These settings follow the exact format as the [Trail Presets](Trail-Presets), where you are not required to list *every* possible option, just the ones you want to set.
 
 Here is an example of a config json
 

@@ -5,12 +5,17 @@ Some settings below have pictures attached to explain them, but some don't.
 ## Enable All Trails
 This option is self explanatory. If turned on, trails will render. If turned off, they won't. They still get sampled though, I might make a toggle for that in the future
 
+<img width="800" alt="Enable All Trails" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/enabletrails.png" />
 
 ## Snap Trail to Wingtip
 This option stores which emitter the trail came from, and tries to snap the first point to the position of that emitter. What this means in practice is that if this option is off, the front of the trail will jitter in proportion to your sample rate. if this option is on, it will always snap to the emitter it came from. This can look strange in sample rates below 20 per second.
 
+![Snap Trail to Wingtip](https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/snapwingtips.gif)
+
 ## Check for FA+Player Wingtips
 If this option is turned on, it will look for the left/right wings of the Fresh Animations Player resource pack, and then move the trail spawners accordingly. This option will be removed if FreshLX adds support for this mod
+
+![FA+Player Wingtips](https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/faplayer.gif)
 
 ## Fade Trails Close to Camera
 This _tries_ to fade trails that are too close to the camera, but with low sample rates it can get flickery, so it is off by default.
@@ -18,9 +23,12 @@ This _tries_ to fade trails that are too close to the camera, but with low sampl
 ## Sample Rate
 this determines the max quality of the trail, and how often a new wingtip point is added to the trail point. This is in times per second (Hz???)
 
+
 ## Delay First Person Trail
 this makes the first person trail delay a bit before showing up/fading in.
 The way the camera works in Minecraft is that your camera is actually where your feet are?? so because of this, at higher FOVs it was possible to see your own trail in front of you, which was very annoying. This option exists to mitigate that
+
+<img width="800" alt="firstpersondelayexplanation" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/firstpersondelayexplanation.png" />
 
 ## First Person Trail Fade Time
 This changes the time it take for the trails to fade in when in first person

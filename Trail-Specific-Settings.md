@@ -6,4 +6,11 @@ The "Your Trails" settings apply to your trails, and will be sent to other clien
 
 This setting toggles YOUR trail specifically, unlike the one in general settings which disables all trails.
 
-<img width="800" alt="Enable Elytra Trails" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/enabletrails.png" />
+<img width="800" alt="Enable Elytra Trails" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/enabletrail.png" />
+
+## Translucent Trails
+
+This settings determines whether or not your trails can have transparency. If trails look weird with shaders, try turning this off!
+Image below is using the "actionsandstuff" preset to show this more clearly.
+
+<img width="800" alt="Translucent Trails" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/translucent.png" />

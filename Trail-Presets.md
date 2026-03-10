@@ -78,4 +78,4 @@ Colors can be stored as hex strings, or directly as integers. Both of these colo
 To define new presets with a resource pack, put them in your resource pack in `assets\elytratrails\config_presets`.
 In game, users will be able to choose them in the "Presets" tab just like any other presets. These cannot override the built in presets, but you can make new ones.
 
-More about how to utilize presets in a resource pack in the Resource Pack Trails section.
+More about how to utilize presets in a resource pack in the [Resource Pack Trails Section](Resource-Pack-Trails)

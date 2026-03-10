@@ -4,7 +4,6 @@ This exists to explain how to use the mod, as well as how to create resource pac
 
 ## Pages
 
-- [Wiki Homepage](Home)
 - [General Settings](General-Settings)
 - [Twirling!](Twirling)
 - [Presets](Trail-Presets)

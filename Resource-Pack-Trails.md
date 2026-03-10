@@ -17,7 +17,14 @@ Some player settings change things about trails depending on if they come from t
 
 Here is an example from my Elytras+ resource pack:
 
+
+<img width="600" alt="custom wingtips" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/resourcepacksupport/airplanewings_example.png" />
+
+
 And this is the in-game result:
+
+<img width="600" alt="Ingame result of custom wingtips" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/resourcepacksupport/airplanewings_example_ingame.png" />
+
 
 If your custom elytra model has any custom wingtips, it will use those instead of the assumed vanilla ones.
 
@@ -70,8 +77,11 @@ Here is an example of a config json
 And here is what it looks like in game:
 
 
+<img width="600" alt="Ingame result of model override" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/resourcepacksupport/hidetrailexample.png" />
 
-Notice that the "maxWidth" is applied to both sides, because leftWingTip doesn't have it defined for itself, while the rightWingTip is using the defaults, and doesn't have "enableRandomWidth" defined for itself, so it doesnt have random width.
+Notice that the "maxWidth" is applied to both sides, because leftWingTip doesn't have it defined for itself, while the rightWingTip is using the defaults.
+
+And on the flipside, "leftWingTip" has enableRandomWidth, but rightWingTip and doesn't have it defined for itself, so it doesnt have random width.
 
 ## Using Presets
 

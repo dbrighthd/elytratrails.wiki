@@ -1,4 +1,3 @@
-# General
 General settings are options that apply to everyone's trails on your screen (as well as some other mod-specific stuff) These settings will _not_ be communicated online.
 
 ## Enable All Trails

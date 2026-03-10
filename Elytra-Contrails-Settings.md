@@ -1,7 +1,7 @@
 # General
 General settings are options that apply to everyone's trails on your screen (as well as some other mod-specific stuff) These settings will _not_ be communicated online.
 
-### Enable All Trails
+## Enable All Trails
 This option is self explanatory. If turned on, trails will render. If turned off, they won't. They still get sampled though, I might make a toggle for that in the future
 
 

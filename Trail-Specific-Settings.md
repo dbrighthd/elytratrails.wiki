@@ -71,6 +71,8 @@ Alpha value of trail from 0 (invisible) to 255 (opaque). if a right trail color 
 Name in preset/config: `"prideTrail"`, Default Value: `""`
 
 Looks for a texture in `assets/elytratrails/textures/trails`. If a texture is set for the right trail, then this option only applies tot he left trail.  built-in textures are:
+<details>
+<summary>CLICK TO SEE FULL LIST OF BUILT IN TEXTURES</summary>
 
 * abrosexual
 * agender
@@ -97,15 +99,23 @@ Looks for a texture in `assets/elytratrails/textures/trails`. If a texture is se
 * transgender
 * unpleasant
 
+</details>
 <img width="800" alt="Pride Trail" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/pridetrail.png" />
 
 
-## Pride Trail/Texture
+## (OPTIONAL) Pride Trail/Texture for Right Trail
 Name in preset/config: `"prideTrailRight"`, Default Value: `""`
 
 Looks for a texture in `assets/elytratrails/textures/trails` to use for specifically the *right* trail.
 Example below uses "transgender" as the prideTrail value.
 
 <img width="800" alt="Pride Trail Right" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/pridetrailright.png" />
+
+## Minimum Speed for Trail
+Name in preset/config: `"trailMinSpeed"`, Default Value: `0.8`
+
+What the minimum speed for trails to appear when "Speed Dependent Trails" is turned on.
+
+<img width="800" alt="Pride Trail Right" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/trailminspeed.gif" />
 
 

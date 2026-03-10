@@ -1,4 +1,4 @@
-General settings are options that apply to everyone's trails on your screen (as well as some other mod-specific stuff) These settings will _not_ be communicated online.
+General settings are options that apply to everyone's trails on your screen (as well as some other mod-specific stuff) These settings will _not_ be sent to other players online.
 
 Some settings below have pictures attached to explain them, but some don't.
 

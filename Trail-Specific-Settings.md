@@ -163,7 +163,7 @@ This lets you define a specific vertical position for trails to emit from. Wingt
 
 
 ## Horizontal Wingtip Position
-Name in preset/config: `"wingtipVerticalPosition"`, Default Value: `1.0`
+Name in preset/config: `"wingtipHorizontalPosition"`, Default Value: `1.0`
 
 This lets you define a specific horizontal position for trails to emit from
 
@@ -171,3 +171,15 @@ This lets you define a specific horizontal position for trails to emit from
 
 
 <img width="800" alt="wingtipHorizontalPosition" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/horizontalwingtipposition.png" />
+
+
+## Depth Wingtip Position
+Name in preset/config: `"wingtipDepthPosition"`, Default Value: `1.0`
+REQUIRES "Dynamic Wingtip Position" TO BE OFF!
+
+This lets you define a specific depth position for trails to emit from
+
+`0.0` is the front of the elytra, and `1.0` is the back of the elytra.
+
+
+<img width="800" alt="wingtipDepthPosition" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/depthwingposition.png" />

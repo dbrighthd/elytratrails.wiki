@@ -4,6 +4,8 @@ The "Your Trails" settings apply to your trails, and will be sent to other clien
 
 # Normal Settings
 
+These are what I would consider the "regular" trail specific settings. There are many more options to configure, but those are in the "Advanced Trail Specific Settings" section!
+
 ## Enable Elytra Trail
 Name in preset/config: `"enableTrail"`, Default Value: `true`
 
@@ -26,6 +28,14 @@ Whether or not your trails glow. Turn this ON if you are lagging, because this m
 
 <img width="800" alt="Translucent Trails" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/glowingtrail.png" />
 
+## Trail Width
+Name in preset/config: `"maxWidth"`, Default Value: `0.05`
+
+The width of the trail at its "maximum" width in blocks. (not counting other width-changing effects)
+
+<img width="800" alt="Max Width" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/maxwidth.png" />
+
+
 ## Width Variation
 Name in preset/config: `"enableRandomWidth"`, Default Value: `false`
 
@@ -33,19 +43,6 @@ Determines whether the trail should variate its width based on perlin noise (see
 
 <img width="800" alt="Random Width Variation" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/widthvariation.gif" />
 
-## Speed Dependent Trail
-Name in preset/config: `"speedDependentTrail"`, Default Value: `true`
-
-Determines whether the trail should only activate when the player is moving over a certain speed. This speed is defined in the "Minimum Speed For Trail" setting.
-
-<img width="800" alt="Speed Dependent Trail" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/speeddependent.gif" />
-
-## Trail Width
-Name in preset/config: `"maxWidth"`, Default Value: `0.05`
-
-The width of the trail at its "maximum" width in blocks. (not counting other width-changing effects)
-
-<img width="800" alt="Max Width" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/maxwidth.png" />
 
 ## Trail Duration
 Name in preset/config: `"trailLifetime"`, Default Value: `2.5`
@@ -54,19 +51,19 @@ How long a trail point should exist for before disappearing. Value is in seconds
 
 <img width="800" alt="Trail Duration" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/traillifetime.png" />
 
-## Trail Color
-Name in preset/config: `"color"`, Default Value: `-1` (parsed as "#FFFFFFFF". Alpha is included in this stored value!!)
+## Speed Dependent Trail
+Name in preset/config: `"speedDependentTrail"`, Default Value: `true`
 
-Color of the trail in hex. if a right trail color is defined then this only applied to the left trail.
+Determines whether the trail should only activate when the player is moving over a certain speed. This speed is defined in the "Minimum Speed For Trail" setting.
 
-<img width="800" alt="Trail Color" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/trailcolor.png" />
+<img width="800" alt="Speed Dependent Trail" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/speeddependent.gif" />
 
-## Trail Alpha
-Name in preset/config: SEE ABOVE, alpha is internally stored with color. Default is 255
+## Minimum Speed for Trail
+Name in preset/config: `"trailMinSpeed"`, Default Value: `0.8`
 
-Alpha value of trail from 0 (invisible) to 255 (opaque). if a right trail color is defined then this only applied to the left trail.
+What the minimum speed for trails to appear when "Speed Dependent Trails" is turned on.
 
-<img width="800" alt="Trail Alpha" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/trailalpha.png" />
+<img width="800" alt="Pride Trail Right" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/trailminspeed.gif" />
 
 
 ## Pride Trail/Texture
@@ -113,73 +110,37 @@ Example below uses "transgender" as the prideTrail value.
 
 <img width="800" alt="Pride Trail Right" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/pridetrailright.png" />
 
-## Minimum Speed for Trail
-Name in preset/config: `"trailMinSpeed"`, Default Value: `0.8`
 
-What the minimum speed for trails to appear when "Speed Dependent Trails" is turned on.
+## Trail Color
+Name in preset/config: `"color"`, Default Value: `-1` (parsed as "#FFFFFFFF". Alpha is included in this stored value!!)
 
-<img width="800" alt="Pride Trail Right" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/trailminspeed.gif" />
+Color of the trail in hex. if "Use Same Color for Both Sides" is off, then this only applied to the left trail.
 
+<img width="800" alt="Trail Color" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/trailcolor.png" />
 
-# Advanced Settings
+## Trail Alpha
+Name in preset/config: SEE ABOVE, alpha is internally stored with color. Default is 255
 
-this is where settings start to get a bit more technical so I split them up into a seperate section
+Alpha value of trail from 0 (invisible) to 255 (opaque). if "Use Same Color for Both Sides" is off, then this only applied to the left trail.
 
+<img width="800" alt="Trail Alpha" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/trailalpha.png" />
 
-## Wireframe Trails
-Name in preset/config: `"wireframeTrails"`, Default Value: `false`
+## Use Same Color for Both Sides
+Name in preset/config: `"useColorBoth"`, Default Value: `false`
 
-Makes the trail render as a wireframe. This was initially added to debug a UV mapping issue (Thanks Flamgop) but we thought it looked cool so we kept it. These are 1 pixel thin so they might be hard to see!
+This option toggles the following two, allowing for the right trail to have a different color than the left trail.
 
-<img width="800" alt="Wireframe Trail" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/wireframetrail.png" />
+## Right Trail Color
+Name in preset/config: `"colorRight"`, Default Value: `-1` (parsed as "#FFFFFFFF". Alpha is included in this stored value!!)
 
-## Dynamic Wingtip Position
-Name in preset/config: `"trailMovesWithElytraAngle"`, Default Value: `true`
+Color of the right trail in hex. ONLY WORKS IF "Use Same Color for Both Sides" IS TURNED OFF!
 
-This shifts where the trail is emitted from based on the elytra's spread. This exists because without it, the contrails would not be coming from the edge of the elytra in that angle! (This does not apply if there is a custom emitter with an elytra model. They can re-add this with EMF animations if they want)
+<img width="800" alt="Trail Color" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/trailcolorright.png" />
 
-<img width="800" alt="trailMovesWithElytraAngle" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/dynamicwingtipposition.gif" />
+## Right Trail Alpha
+Name in preset/config: SEE ABOVE, alpha is internally stored with color. Default is 255
 
-## Wingtip AOA Correction
-Name in preset/config: `"trailMovesWithAngleOfAttack"`, Default Value: `true`
+Alpha value of the right trail from 0 (invisible) to 255 (opaque). ONLY WORKS IF "Use Same Color for Both Sides" IS TURNED OFF!
 
-This shifts the vertical position of the wingtip depending on your pitch relative to your velocity angle. This is here in order to make sure the trail doesn't go "through" the wing when rapidly pitching down. This is really hard to show, so the pictures aren't 1 to 1.
+<img width="800" alt="Trail Alpha" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/trailalpharight.png" />
 
-Ignore the wobbling of the trail, focus on _where_ the trail is being emitted from:
-
-<img width="800" alt="trailMovesWithAngleOfAttack" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/aoacorrection.png" />
-
-## Vertical Wingtip Position
-Name in preset/config: `"wingtipVerticalPosition"`, Default Value: `0.5`
-REQUIRES "Wingtip AOA Correction" TO BE OFF!
-
-> Note for resource pack creators: the following wingtip position settings are different than the `offsetX`, `offsetY`, and `offsetZ` for non-EMF entity trails, as these have two very different scales and meanings.
-
-This lets you define a specific vertical position for trails to emit from. Wingtip AOA Correction must be off for this to work! This is used in the "actionsandstuff" preset to account for the thicker trail start. It is also a useful setting if you are using certain capes that dont have the same wingtip as vanilla (For example the 15 year anniversary cape, its best so set this value to `1.0` for that one and disable AOA correction!). The default is `0.5` as to prevent the clipping that Wingtip AOA Correction tries to reduce.
-
-`0.0` is the bottom of the elytra, and `1.0` is the top of the elytra.
-
-<img width="800" alt="trailMovesWithAngleOfAttack" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/verticalwingtipposition.png" />
-
-
-## Horizontal Wingtip Position
-Name in preset/config: `"wingtipHorizontalPosition"`, Default Value: `1.0`
-
-This lets you define a specific horizontal position for trails to emit from
-
-`0.0` is the base of the elytra, and `1.0` is the end of the elytra.
-
-
-<img width="800" alt="wingtipHorizontalPosition" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/horizontalwingtipposition.png" />
-
-
-## Depth Wingtip Position
-Name in preset/config: `"wingtipDepthPosition"`, Default Value: `1.0`
-REQUIRES "Dynamic Wingtip Position" TO BE OFF!
-
-This lets you define a specific depth position for trails to emit from
-
-`0.0` is the front of the elytra, and `1.0` is the back of the elytra.
-
-
-<img width="800" alt="wingtipDepthPosition" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/depthwingposition.png" />

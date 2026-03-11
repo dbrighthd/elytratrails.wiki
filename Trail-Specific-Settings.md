@@ -2,6 +2,8 @@ These are the settings in the "Your Trails" or the "Other's Trails" sections.
 
 The "Your Trails" settings apply to your trails, and will be sent to other clients if the server has the mod/plugin. If the server doesn't have the mod, the other clients will see your trails as their "Other's Trails" setting.
 
+# Normal Settings
+
 ## Enable Elytra Trail
 Name in preset/config: `"enableTrail"`, Default Value: `true`
 
@@ -119,3 +121,6 @@ What the minimum speed for trails to appear when "Speed Dependent Trails" is tur
 <img width="800" alt="Pride Trail Right" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/trailminspeed.gif" />
 
 
+# Advanced Settings
+
+this is where settings start to get a bit more technical so I split them up into a seperate section

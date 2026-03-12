@@ -4,7 +4,7 @@ Trail presets are stored as JSON files, and can be used by players to save and r
 
 Every element in a preset file will apply itself to the user's "Your Trails" settings. When exported from in-game, the preset file contains every single setting from that tab. Exported trail configs go to the user's `minecraft directory/config/elytratrail_presets` folder, and are loaded from there as well.
 
-Here is what the "default" preset would look like when exported:
+Here is what the "default" preset looks like:
 
 ```json
 {
@@ -17,12 +17,12 @@ Here is what the "default" preset would look like when exported:
   "trailLifetime": 2.5,
   "startRampDistance": 4.0,
   "endRampDistance": 10.0,
-  "color": "#FFFFFFFF",
+  "color": -1,
   "randomWidthVariation": 0.5,
   "prideTrail": "",
   "fadeStart": false,
   "fadeStartDistance": 1.0,
-  "fadeEnd": true,
+  "lifeTimeFade": true,
   "glowingTrails": false,
   "translucentTrails": true,
   "wireframeTrails": false,
@@ -42,7 +42,7 @@ Here is what the "default" preset would look like when exported:
   "maxWidthSpeed": 2.0,
   "trailMovesWithAngleOfAttack": true,
   "useColorBoth": true,
-  "colorRight": "#FFFFFFFF",
+  "colorRight": -1,
   "wingtipVerticalPosition": 0.5,
   "wingtipHorizontalPosition": 1.0,
   "wingtipDepthPosition": 1.0,

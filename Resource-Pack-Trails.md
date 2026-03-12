@@ -21,7 +21,7 @@ Here is an example from my Elytras+ resource pack:
 
 
 <img width="600" alt="custom wingtips" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/resourcepacksupport/airplanewings_example.png" />
-
+> To toggle whether an emitter actually emits trails, set it's "visible" variable to false with EMF animations.
 
 And this is the in-game result:
 
@@ -30,7 +30,7 @@ And this is the in-game result:
 
 If your custom elytra model has any custom wingtips, it will use those instead of the assumed vanilla ones.
 
-**THIS WILL WORK ON ANY ELYTRA MODEL, OR ANY NON-PLAYER ENTITY MODEL**  (Allays are kind of broken for now though)
+> This should work on any entity model, including player models.
 
 ## Trail Model Overrides
 

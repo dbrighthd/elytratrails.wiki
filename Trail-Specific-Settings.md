@@ -142,3 +142,6 @@ Alpha value of the right trail from 0 (invisible) to 255 (opaque). ONLY WORKS IF
 
 <img width="800" alt="Trail Alpha" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/trailalpharight.png" />
 
+
+## Advanced Settings
+For advances settings go to the [Advanced Trail Specific Settings](Advanced-Trail-Specific-Settings) section!

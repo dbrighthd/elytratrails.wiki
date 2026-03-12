@@ -1,8 +1,4 @@
-
-
-# Advanced Settings
-
-this is where settings start to get a bit more technical so I split them up into a seperate section
+This is where settings start to get a bit more technical so I split them up into a seperate section
 
 
 ## Wireframe Trails

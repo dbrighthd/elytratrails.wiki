@@ -21,6 +21,7 @@ Here is an example from my Elytras+ resource pack:
 
 
 <img width="600" alt="custom wingtips" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/resourcepacksupport/airplanewings_example.png" />
+
 > To toggle whether an emitter actually emits trails, set it's "visible" variable to false with EMF animations.
 
 And this is the in-game result:

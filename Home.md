@@ -5,6 +5,8 @@ This exists to explain how to use the mod, as well as how to create resource pac
 ## Pages
 
 - [General Settings](General-Settings)
+- [Trail Specific Settings](Trail-Specific-Settings)
+- [Advanced Trail Specific Settings](Advanced-Trail-Specific-Settings)
 - [Twirling!](Twirling)
 - [Presets](Trail-Presets)
 - [Resource Packs](Resource-Pack-Trails)

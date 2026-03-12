@@ -1,4 +1,4 @@
-This is where settings start to get a bit more technical so I split them up into a seperate section
+This is where settings start to get a bit more technical so I split them up into a seperate section. Check [Trail Specific Settings](Trail-Specific-Settings) for the "normal" settings.
 
 
 ## Wireframe Trails

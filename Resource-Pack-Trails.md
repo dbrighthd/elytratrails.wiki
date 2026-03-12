@@ -31,7 +31,7 @@ And this is the in-game result:
 
 If your custom elytra model has any custom wingtips, it will use those instead of the assumed vanilla ones.
 
-> This should work on any entity model, including player models.
+> This should work on any entity model, except the player model.
 
 ## Trail Model Overrides
 

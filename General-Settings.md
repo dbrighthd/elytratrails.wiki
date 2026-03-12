@@ -25,6 +25,17 @@ This _tries_ to fade trails that are too close to the camera, but with low sampl
 
 ## Sample Rate
 this determines the max quality of the trail, and how often a new wingtip point is added to the trail point. This is in times per second (Hz???)
+Can't sample faster than your framerate. To see performance benefits of turning this lower, it is good to turn off "Trail Spline Smoothing" as well.
+
+> Note: "Trail Spline Smoothing" is turned off for the sake of demonstrating sample rate better
+<img width="800" alt="log trails" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/samplerate.png" />
+
+
+## Trail Spline Smoothing
+Makes the trails look smoother using [Catmull-Rom Splines](https://en.wikipedia.org/wiki/Catmull%E2%80%93Rom_spline). This is here so that when you turn fast or twirl, the trail doesn't look choppy (without needing to sample much more often). The downside is that it will also smooth out low-sample rate trails, meaning if you turn that down for performance reasons it will still render a lot of faces. 
+
+<img width="800" alt="log trails" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/usesplines.png" />
+
 
 
 ## Delay First Person Trail

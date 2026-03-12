@@ -61,6 +61,9 @@ Packs can use this functionality to define one trail per entity without needing 
 ## Log Trails
 This logs trail creation and deletion. For the most part keep this off (as it causes logspam and potentially extra lag) unless I ask you to turn it on to debug something
 
+<img width="800" alt="log trails" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/logsexample.png" />
+
+
 ## Shader Forces Glowing 
 A lot of shader packs don't like it when I try to render translucent trails, but are okay with them if they are glowing. this option exists if people want the non-glowing translucent trails anyway. (Non-translucent non-glowing trails still work) (Except maybe wireframe)
 

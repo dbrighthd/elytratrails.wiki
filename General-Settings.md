@@ -3,7 +3,7 @@ General settings are options that apply to everyone's trails on your screen (as 
 Some settings below have pictures attached to explain them, but some don't.
 
 ## Enable All Trails
-This option is self explanatory. If turned on, trails will render. If turned off, they won't. They still get sampled though, I might make a toggle for that in the future
+This option is self explanatory. If turned on, trails will render/sample
 
 <img width="800" alt="Enable All Trails" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/enabletrails.png" />
 
@@ -19,6 +19,9 @@ If this option is turned on, it will look for the left/right wings of the Fresh 
 
 ## Fade Trails Close to Camera
 This _tries_ to fade trails that are too close to the camera, but with low sample rates it can get flickery, so it is off by default.
+
+<img width="800" alt="log trails" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/cameradistancefade.png" />
+
 
 ## Sample Rate
 this determines the max quality of the trail, and how often a new wingtip point is added to the trail point. This is in times per second (Hz???)

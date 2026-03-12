@@ -90,7 +90,7 @@ The amplitude of the width variation. I might in the future make an option to ch
 Name in preset/config: `"fadeStart"`, Default Value: `false`
 > Requires `"translucentTrails"` to be `true`
 
-Makes trail fade in at the start of the trail (Image uses startRampDistance 0)
+Makes trail fade in at the start of the trail.
 
 <img width="800" alt="fadeStart" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/startdistancefade.png" />
 
@@ -101,7 +101,7 @@ Name in preset/config: `"fadeStartDistance"`, Default Value: `1.0`
 > REQUIRES `"translucentTrails"` to be `true`
 
 
-Makes trail fade in at the start of the trail (Image uses startRampDistance 0)
+Makes trail fade in at the start of the trail
 
 <img width="800" alt="fadeStartDistance" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/startfadedistance.png" />
 
@@ -111,7 +111,7 @@ Name in preset/config: `"endDistanceFade"`, Default Value: `false`
 > REQUIRES `"translucentTrails"` to be `true`
 
 
-Makes trail fade out at the end of the trail based on distance from the end (Image uses endRampDistance 0)
+Makes trail fade out at the end of the trail based on distance from the end.
 
 <img width="800" alt="endDistanceFade" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/enddistancefade.png" />
 
@@ -121,7 +121,103 @@ Name in preset/config: `"endDistanceFadeAmount"`, Default Value: `1.0`
 
 > REQUIRES `"translucentTrails"` to be `true`
 
-Distance at which to fade the trail out (Image uses endRampDistance 0)
+Distance at which to fade the trail out.
 
 <img width="800" alt="endDistanceFadeAmount" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/endfadedistance.png" />
 
+
+## Trail Lifetime Fadout
+Name in preset/config: `"lifeTimeFade"`, Default Value: `true`
+> REQUIRES `"translucentTrails"` to be `true`
+
+Whether or not the trail should fade out over time. This is different to `endDistanceFade` because this affects every trail point from start to finish. The opacity proportional to age divided by lifetime.
+
+<img width="800" alt="endDistanceFadeAmount" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/endfadedistance.png" />
+
+## Width Changes Over Lifetime
+Name in preset/config: `"increaseWidthOverTime"`, Default Value: `false`
+
+This makes the width change over the trail's lifetime. Can be useful for simulating the contrail "dissipating" if paired with lifetime fadeout
+
+<img width="800" alt="increaseWidthOverTime" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/widthovertime.png" />
+
+## Width Start Multiplier
+Name in preset/config: `"startingWidthMultiplier"`, Default Value: `1.0`
+> REQUIRES `"increaseWidthOverTime"` to be `true`
+
+Width multiplier (to multiple by maxWidth) when the trail point's age is 0
+
+<img width="800" alt="startingWidthMultiplier" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/widthmultiplierstartamount.png" />
+
+## Width End Multiplier
+Name in preset/config: `"endingWidthMultiplier"`, Default Value: `5.0`
+> REQUIRES `"increaseWidthOverTime"` to be `true`
+
+Width multiplier (to multiple by maxWidth) when the trail point's age is at trailLifetime
+
+<img width="800" alt="endingWidthMultiplier" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/widthmultiplierendamount.png" />
+
+## Distance Before Trail Starts
+Name in preset/config: `"distanceTillTrailStart"`, Default Value: `0.0`
+
+The distance between the trail's emitter and when the trail should start being visible. 
+> Note: trail points are still 'aging' while they are not visible, so the longer this is the more faded they will be if `lifeTimeFade` is `true`.
+
+<img width="800" alt="distanceTillTrailStart" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/distancetilltrailstarts.png" />
+
+## Distance to Subtract from End
+Name in preset/config: `"distanceTillTrailEnd"`, Default Value: `0.0`
+
+The distance between the trail's actual end and when the trail's perceived end should be
+> Note: trail points are still 'aging' while they are not visible, so the longer this is the less faded they will be when cut off if `lifeTimeFade` is `true`.
+
+<img width="800" alt="distanceTillTrailEnd" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/disttrailend.png" />
+
+## Speed Dependent Transparency
+Name in preset/config: `"speedBasedAlpha"`, Default Value: `false`
+> REQUIRES `"translucentTrails"` to be `true`
+
+Whether the alpha of the trail should be dependent on the speed of the entity that emitted that trail point at the time of emission
+
+<img width="800" alt="speedBasedAlpha" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/speedbasedalpha.gif" />
+
+## 0 Alpha Speed
+Name in preset/config: `"minAlphaSpeed"`, Default Value: `0.75`
+> REQUIRES `"speedBasedAlpha"` to be `true`
+
+> REQUIRES `"translucentTrails"` to be `true`
+
+The speed the entity should be going at for the alpha of the trail at that point to multiplied 0 (invisible).
+
+## Full Alpha Speed
+Name in preset/config: `"maxAlphaSpeed"`, Default Value: `2.0`
+> REQUIRES `"speedBasedAlpha"` to be `true`
+
+> REQUIRES `"translucentTrails"` to be `true`
+
+The speed the entity should be going at for the alpha of the trail at that point to be multiplied by 1.
+
+## Speed Dependent Width
+Name in preset/config: `"speedBasedWidth"`, Default Value: `false`
+> REQUIRES `"translucentTrails"` to be `true`
+
+Whether the width of the trail should be dependent on the speed of the entity that emitted that trail point at the time of emission
+
+<img width="800" alt="speedBasedWidth" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/speedbasedwidth.gif" />
+
+
+## 0 Width Speed
+Name in preset/config: `"minWidthSpeed"`, Default Value: `0.75`
+> REQUIRES `"speedBasedWidth"` to be `true`
+
+> REQUIRES `"translucentTrails"` to be `true`
+
+The speed the entity should be going at for the width of the trail at that point to be multiplied by 0 (invisible).
+
+## Full Width Speed
+Name in preset/config: `"minWidthSpeed"`, Default Value: `2.0`
+> REQUIRES `"speedBasedWidth"` to be `true`
+
+> REQUIRES `"translucentTrails"` to be `true`
+
+The speed the entity should be going at for the width of the trail at that point to be multiplied by 1.

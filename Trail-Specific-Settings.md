@@ -2,9 +2,7 @@ These are the settings in the "Your Trails" or the "Other's Trails" sections.
 
 The "Your Trails" settings apply to your trails, and will be sent to other clients if the server has the mod/plugin. If the server doesn't have the mod, the other clients will see your trails as their "Other's Trails" setting.
 
-# Normal Settings
-
-These are what I would consider the "regular" trail specific settings. There are many more options to configure, but those are in the "Advanced Trail Specific Settings" section!
+These are what I would consider the "regular" trail specific settings. There are many more options to configure, but those are in the [Advanced Trail Specific Settings](Advanced-Trail-Specific-Settings) section!
 
 ## Enable Elytra Trail
 Name in preset/config: `"enableTrail"`, Default Value: `true`

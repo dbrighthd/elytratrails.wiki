@@ -128,7 +128,7 @@ Name in preset/config: `"lifeTimeFade"`, Default Value: `true`
 
 Whether or not the trail should fade out over time. This is different to `endDistanceFade` because this affects every trail point from start to finish. The opacity proportional to age divided by lifetime.
 
-<img width="800" alt="endDistanceFadeAmount" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/endfadedistance.png" />
+<img width="800" alt="lifeTimeFade" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/lifetimefadeout.png" />
 
 ## Width Changes Over Lifetime
 Name in preset/config: `"increaseWidthOverTime"`, Default Value: `false`

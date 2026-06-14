@@ -197,7 +197,7 @@ Name in preset/config: `"maxAlphaSpeed"`, Default Value: `2.0`
 
 The speed the entity should be going at for the alpha of the trail at that point to be multiplied by 1.
 
-Check the [Desmos Tool](https://www.desmos.com/calculator/qipsgx7exf) for clarification
+Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
 
 ## Speed Dependent Width
 Name in preset/config: `"speedBasedWidth"`, Default Value: `false`
@@ -218,7 +218,7 @@ Name in preset/config: `"minWidthSpeed"`, Default Value: `0.75`
 
 The speed the entity should be going at for the width of the trail at that point to be multiplied by 0 (invisible).
 
-Check the [Desmos Tool](https://www.desmos.com/calculator/qipsgx7exf) for clarification
+Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
 
 ## Full Width Speed
 Name in preset/config: `"minWidthSpeed"`, Default Value: `2.0`
@@ -228,4 +228,4 @@ Name in preset/config: `"minWidthSpeed"`, Default Value: `2.0`
 
 The speed the entity should be going at for the width of the trail at that point to be multiplied by 1.
 
-Check the [Desmos Tool](https://www.desmos.com/calculator/qipsgx7exf) for clarification
+Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification

@@ -55,11 +55,13 @@ This makes all trails be affected by "wind". This works by using perlin noise an
 
 ## Wind Noise Scale
 The "scale" of the perlin noise mentioned above. Larger values will make the noise much more noisy, smaller will make it smoother.
+> REQUIRES `"Wind Despersion"` to be `true`
 
 <img width="800" alt="windnoiseexample" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/windnoisescale.gif" />
 
 ## Wind Speed
 Speed at which wind should push trails.
+> REQUIRES `"Wind Despersion"` to be `true`
 
 <img width="800" alt="windnoiseexample" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/general/windspeed.gif" />
 

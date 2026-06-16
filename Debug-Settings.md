@@ -1,3 +1,5 @@
+Settings that the typical user shouldn't need to touch, but are here just in case.
+
 ## Resource Pack Overrides
 If this is on, resource packs can override the settings of your elytra's trails. If you want to ignore that and keep your own settings, turn this off.
 

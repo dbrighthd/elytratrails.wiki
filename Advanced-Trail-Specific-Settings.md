@@ -175,7 +175,7 @@ Name in preset/config: `"speedBasedAlpha"`, Default Value: `false`
 
 Whether the alpha of the trail should be dependent on the speed of the entity that emitted that trail point at the time of emission
 > Note: It might be a bit hard to wrap your head around what `speedBasedAlpha` and `speedBasedWidth` entail, so I made a desmos tool to try to visualize it better: 
-[Desmos Speed Based Width/Alpha](https://www.desmos.com/calculator/7rmbjrovdb)
+[Desmos Speed Based Width/Alpha Tool](https://www.desmos.com/calculator/7rmbjrovdb)
 
 <img width="800" alt="speedBasedAlpha" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/speedbasedalpha.gif" />
 
@@ -187,7 +187,7 @@ Name in preset/config: `"minAlphaSpeed"`, Default Value: `0.75`
 
 The speed the entity should be going at for the alpha of the trail at that point to multiplied 0 (invisible).
 
-Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
+Check the [Desmos Speed Based Width/Alpha Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
 
 ## Full Alpha Speed
 Name in preset/config: `"maxAlphaSpeed"`, Default Value: `2.0`
@@ -197,14 +197,14 @@ Name in preset/config: `"maxAlphaSpeed"`, Default Value: `2.0`
 
 The speed the entity should be going at for the alpha of the trail at that point to be multiplied by 1.
 
-Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
+Check the [Desmos Speed Based Width/Alpha Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
 
 ## Speed Dependent Width
 Name in preset/config: `"speedBasedWidth"`, Default Value: `false`
 
 Whether the width of the trail should be dependent on the speed of the entity that emitted that trail point at the time of emission
 
-Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
+Check the [Desmos Speed Based Width/Alpha Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
 
 <img width="800" alt="speedBasedWidth" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/speedbasedwidth.gif" />
 
@@ -215,7 +215,7 @@ Name in preset/config: `"minWidthSpeed"`, Default Value: `0.75`
 
 The speed the entity should be going at for the width of the trail at that point to be multiplied by 0 (invisible).
 
-Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
+Check the [Desmos Speed Based Width/Alpha Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
 
 ## Full Width Speed
 Name in preset/config: `"maxWidthSpeed"`, Default Value: `2.0`
@@ -223,16 +223,15 @@ Name in preset/config: `"maxWidthSpeed"`, Default Value: `2.0`
 
 The speed the entity should be going at for the width of the trail at that point to be multiplied by 1.
 
-Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
+Check the [Desmos Speed Based Width/Alpha Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
 
-AOAOAOAOAOAOA
 
 ## AOA Dependent Transparency
 Name in preset/config: `"aoaBasedAlpha"`, Default Value: `false`
 > REQUIRES `"translucentTrails"` to be `true`
 
 Whether the alpha of the trail should be dependent on the speed of the entity that emitted that trail point at the time of emission
-> Note: It might be a bit hard to wrap your head around what `speedBasedAlpha` and `speedBasedWidth` entail, so I made a desmos tool to try to visualize it better: 
+> Note: It might be a bit hard to wrap your head around what `aoaBasedAlpha` and `aoaBasedWidth` entail, so I made a desmos tool to try to visualize it better: 
 [Desmos AOA Based Width/Alpha Tool](https://www.desmos.com/calculator/qipsgx7exf)
 
 <img width="800" alt="speedBasedAlpha" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/aoabasedalpha.gif" />

@@ -201,7 +201,6 @@ Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarif
 
 ## Speed Dependent Width
 Name in preset/config: `"speedBasedWidth"`, Default Value: `false`
-> REQUIRES `"translucentTrails"` to be `true`
 
 Whether the width of the trail should be dependent on the speed of the entity that emitted that trail point at the time of emission
 
@@ -219,9 +218,67 @@ The speed the entity should be going at for the width of the trail at that point
 Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
 
 ## Full Width Speed
-Name in preset/config: `"minWidthSpeed"`, Default Value: `2.0`
+Name in preset/config: `"maxWidthSpeed"`, Default Value: `2.0`
 > REQUIRES `"speedBasedWidth"` to be `true`
 
 The speed the entity should be going at for the width of the trail at that point to be multiplied by 1.
 
 Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
+
+AOAOAOAOAOAOA
+
+## AOA Dependent Transparency
+Name in preset/config: `"aoaBasedAlpha"`, Default Value: `false`
+> REQUIRES `"translucentTrails"` to be `true`
+
+Whether the alpha of the trail should be dependent on the speed of the entity that emitted that trail point at the time of emission
+> Note: It might be a bit hard to wrap your head around what `speedBasedAlpha` and `speedBasedWidth` entail, so I made a desmos tool to try to visualize it better: 
+[Desmos AOA Based Width/Alpha Tool](https://www.desmos.com/calculator/qipsgx7exf)
+
+<img width="800" alt="speedBasedAlpha" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/aoabasedalpha.gif" />
+
+## 0 Alpha AOA Angle
+Name in preset/config: `"minAlphaAOA"`, Default Value: `10.0`
+> REQUIRES `"aoaBasedAlpha"` to be `true`
+
+> REQUIRES `"translucentTrails"` to be `true`
+
+The Angle of attack (in degrees) the entity should be at for the alpha of the trail at that point to multiplied 0 (invisible).
+
+Check the [Desmos AOA Based Width/Alpha Tool](https://www.desmos.com/calculator/qipsgx7exf) for clarification
+
+## Full Alpha AOA Angle
+Name in preset/config: `"maxAlphaAOA"`, Default Value: `90.0`
+> REQUIRES `"aoaBasedAlpha"` to be `true`
+
+> REQUIRES `"translucentTrails"` to be `true`
+
+The Angle of attack (in degrees) the entity should be at for the alpha of the trail at that point to be multiplied by 1.
+
+Check the [Desmos AOA Based Width/Alpha Tool](https://www.desmos.com/calculator/qipsgx7exf) for clarification
+
+## AOA Dependent Width
+Name in preset/config: `"aoaBasedWidth"`, Default Value: `false`
+
+Whether the width of the trail should be dependent on the angle of attack of the entity that emitted that trail point at the time of emission
+
+Check the [Desmos AOA Based Width/Alpha Tool](https://www.desmos.com/calculator/qipsgx7exf) for clarification
+
+<img width="800" alt="speedBasedWidth" src="https://github.com/dbrighthd/elytratrails-docs/blob/main/config/trailspecific/advanced/aoabasedwidth.gif" />
+
+
+## 0 Width AOA Angle
+Name in preset/config: `"minWidthAOA"`, Default Value: `10.0`
+> REQUIRES `"aoaBasedWidth"` to be `true`
+
+The Angle of Attack (in degrees) the entity should be at for the width of the trail at that point to be multiplied by 0 (invisible).
+
+Check the [Desmos AOA Based Width/Alpha Tool](https://www.desmos.com/calculator/qipsgx7exf) for clarification
+
+## Full Width Speed
+Name in preset/config: `"maxWidthAOA"`, Default Value: `90.0`
+> REQUIRES `"aoaBasedWidth"` to be `true`
+
+The Angle of Attack (in degrees) the entity should be at for the width of the trail at that point to be multiplied by 1.
+
+Check the [Desmos AOA Based Width/Alpha Tool](https://www.desmos.com/calculator/qipsgx7exf) for clarification                 

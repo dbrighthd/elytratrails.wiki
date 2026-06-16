@@ -214,8 +214,6 @@ Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarif
 Name in preset/config: `"minWidthSpeed"`, Default Value: `0.75`
 > REQUIRES `"speedBasedWidth"` to be `true`
 
-> REQUIRES `"translucentTrails"` to be `true`
-
 The speed the entity should be going at for the width of the trail at that point to be multiplied by 0 (invisible).
 
 Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarification
@@ -223,8 +221,6 @@ Check the [Desmos Tool](https://www.desmos.com/calculator/7rmbjrovdb) for clarif
 ## Full Width Speed
 Name in preset/config: `"minWidthSpeed"`, Default Value: `2.0`
 > REQUIRES `"speedBasedWidth"` to be `true`
-
-> REQUIRES `"translucentTrails"` to be `true`
 
 The speed the entity should be going at for the width of the trail at that point to be multiplied by 1.
 

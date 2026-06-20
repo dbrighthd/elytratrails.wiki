@@ -132,7 +132,9 @@ If you want to define custom elytra trails without requiring an EMF model, my mo
 
 If you want to define custom ENTITY trails without EMF, this gets a bit more limited, you can define ONE trail per entity without EMF. The settings for this trail must be in the "defaults" section of the JSON.
 
-The trail will spawn at the "center" of the entity (what ever the game considers the center, depends on the entity but for most models it is the feet), but you can offset this by definined `xOffset`, `yOffset`, and `zOffset`. These are in model units, so the same that blockbench uses.
+The trail will spawn at the "center" of the entity (what ever the game considers the center, depends on the entity but for most models it is the feet), but you can offset this by definined `xOffset`, `yOffset`, and `zOffset`. These are in model units*, so the same that blockbench uses.
+
+*For entities like thrown ender pearls or snowballs that do not have entity models, these will use block position sizes for their offsets
 
 Here is an example of how the built-in arrow resource pack defines it in arrow.json, to make the trail come from the back of the arrow
 ```json
